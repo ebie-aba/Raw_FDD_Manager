@@ -1,0 +1,14 @@
+**/dist/
+**/build/
+**/build_*/
+*.ini
+*.aba
+*.ebe
+*.eba
+*.img
+*.ima
+*.hdm
+*.2dd
+*.hfe
+.DS_Store
+Thumbs.db
