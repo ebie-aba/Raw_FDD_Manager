@@ -15,7 +15,7 @@
 | ツール／バージョンフォルダ | 状態 | 概要・マニュアルリンク |
 | :--- | :--- | :--- |
 | **[Raw2HDManager/v1.0](./Raw2HDManager/v1.0/)** | **公開中 (v1.0)** | **RAW 2HD FDD Block Manager**（1.5MB 境界 RAW ブロック方式／2HD・2DD 混在スロット編集・バックアップ・大量複製・実 FDD 吸い出し対応）<br>・概要: **[README.md](./Raw2HDManager/v1.0/README.md)** ／ 起動・使い方・エラー対策: **[MANUAL.md](./Raw2HDManager/v1.0/MANUAL.md)** ／ ビルド手順: **[BUILD_MANUAL.md](./Raw2HDManager/v1.0/BUILD_MANUAL.md)** |
-| `Raw2DDManager/v0.1_untested_beta` | 公開予定 (v0.1) | **RAW 2DD FDD Block Manager**（1.0MB 境界 2DD 専用エミュレーター向け・実機未検証ベータ版） |
+| `Raw2DDManager/v0.1_untested_beta` | 公開中 (v0.1) | **RAW 2DD FDD Block Manager**（1.0MB 境界 2DD 専用エミュレーター向け・実機未検証ベータ版） |
 | `Overdrive_VFD_Manager/v0.1_untested_beta` | 公開予定 (v0.1) | **Overdrive VFD Manager**（複数スロット連結大容量仮想ボリューム管理・実機未検証ベータ版） |
 
 ---
