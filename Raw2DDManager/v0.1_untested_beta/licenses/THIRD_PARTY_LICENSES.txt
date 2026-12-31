@@ -1,0 +1,80 @@
+================================================================================
+THIRD-PARTY SOFTWARE LICENSES (RAW 2DD FDD Block Manager)
+================================================================================
+
+This software uses and/or bundles the following third-party open-source
+libraries. Each component is governed by its respective license.
+
+--------------------------------------------------------------------------------
+1. Qt 6 (Qt6Core / QtCore, Qt6Gui / QtGui, Qt6Widgets / QtWidgets, Plugins)
+--------------------------------------------------------------------------------
+Copyright (C) The Qt Company Ltd. and other contributors.
+License: GNU Lesser General Public License version 3 (LGPL v3)
+Full license texts are included in this directory:
+  - LICENSE.LGPLv3.txt
+  - LICENSE.GPLv3.txt
+
+Compliance Notes (LGPL v3):
+- Qt 6 is dynamically linked (.dll on Windows / .so on Linux / macOS frameworks
+  and .dylib inside the .app bundle on macOS) without modification, allowing
+  users to replace the bundled Qt 6 libraries with compatible versions.
+- Corresponding Qt 6 source code is available from The Qt Company:
+  https://download.qt.io/official_releases/qt/
+  and from the respective distribution repositories (MSYS2 / Ubuntu 24.04 /
+  Homebrew https://brew.sh/).
+
+--------------------------------------------------------------------------------
+2. zlib
+--------------------------------------------------------------------------------
+Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler
+License: zlib License
+
+This software is provided 'as-is', without any express or implied warranty.
+In no event will the authors be held liable for any damages arising from
+the use of this software.
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it freely,
+subject to the following restrictions:
+1. The origin of this software must not be misrepresented; you must not claim
+   that you wrote the original software.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+
+--------------------------------------------------------------------------------
+3. MinGW-w64 & GCC Runtime Libraries (Windows UCRT64 Build)
+--------------------------------------------------------------------------------
+- MinGW-w64 runtime (libwinpthread, etc.):
+  Zope Public License (ZPL) 2.1 / MIT / Public Domain
+  https://www.mingw-w64.org/
+- GCC runtime libraries (libstdc++, libgcc_s):
+  GNU General Public License v3 with GCC Runtime Library Exception v3.1
+  (allows linking into applications under any license)
+  https://www.gnu.org/licenses/gcc-exception-3.1.html
+
+--------------------------------------------------------------------------------
+4. Indirect Runtime Dependencies Bundled with Qt 6 Release Builds
+--------------------------------------------------------------------------------
+Depending on the target OS (Windows MSYS2 UCRT64, Linux Ubuntu 24.04,
+or macOS Apple Silicon Homebrew), release builds automatically
+bundle standard shared libraries required by Qt 6, which may include:
+
+- ICU (International Components for Unicode)      : Unicode License v3 / ICU License
+- FreeType                                        : FreeType License (FTL) / GPLv2
+- HarfBuzz                                        : MIT License (Old MIT)
+- PCRE2                                           : BSD 3-Clause License
+- libpng                                          : libpng License
+- libjpeg-turbo                                   : BSD / IJG / zlib License
+- Zstandard (libzstd)                             : BSD 3-Clause License
+- bzip2 (libbz2)                                  : BSD-style License
+- Brotli                                          : MIT License
+- double-conversion                               : BSD 3-Clause License
+- MD4C (libmd4c)                                  : MIT License
+- Graphite2                                       : MIT / LGPLv2.1+
+- BLAKE2 (libb2)                                  : CC0 1.0 Universal
+- GLib / gettext-runtime (libintl) / libiconv     : LGPLv2.1+
+- D-Bus / XCB / Wayland / libxkbcommon            : LGPL / MIT / AFL (Linux builds)
+
+All bundled libraries are unmodified distribution packages obtained from
+MSYS2 UCRT64 (Windows), Ubuntu 24.04 LTS (Linux), or Homebrew and standard
+system frameworks (macOS arm64).
